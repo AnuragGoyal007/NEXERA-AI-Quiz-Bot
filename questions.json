@@ -1,0 +1,52 @@
+[
+    {
+        "question": "Which company developed ChatGPT?",
+        "options": [
+            "Google",
+            "OpenAI",
+            "Meta",
+            "Amazon"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Which protocol is secure?",
+        "options": [
+            "HTTP",
+            "HTTPS",
+            "FTP",
+            "SMTP"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "How many bits are in one byte?",
+        "options": [
+            "4",
+            "8",
+            "16",
+            "32"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Which language is used for Discord.py?",
+        "options": [
+            "Java",
+            "Python",
+            "C++",
+            "JavaScript"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "Which planet is known as the Red Planet?",
+        "options": [
+            "Earth",
+            "Mars",
+            "Jupiter",
+            "Venus"
+        ],
+        "answer": 1
+    }
+]
